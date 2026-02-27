@@ -1,5 +1,5 @@
 {
-  "name": "one-search-mcp",
+  "name": "@iflow-mcp/yokingma-one-search-mcp",
   "version": "1.1.2",
   "description": "One Search MCP Server, Web Search & Crawl & Scraper & Extract, support agent-browser, SearXNG, Tavily, DuckDuckGo, Bing, etc.",
   "mcpName": "io.github.yokingma/one-search-mcp",
@@ -31,7 +31,7 @@
   "module": "./dist/index.js",
   "types": "./dist/index.d.ts",
   "bin": {
-    "one-search-mcp": "dist/index.js"
+    "iflow-mcp-yokingma-one-search-mcp": "dist/index.js"
   },
   "files": [
     "dist/**"
